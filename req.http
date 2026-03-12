@@ -1,0 +1,71 @@
+### read all users
+GET http://localhost:1424/user-api/users
+
+### read a user by id
+GET http://localhost:1424/user-api/users/03
+
+###
+POST http://localhost:1424/user-api/users
+Content-Type: application/json
+
+{
+  "id":"9",
+  "name":"mahesh",
+  "age":21
+}
+
+###
+POST http://localhost:1424/user-api/users
+Content-Type: application/json
+
+{
+  "id":"03",
+  "name":"sanju",
+  "age":20
+}
+
+###
+PUT http://localhost:1424/user-api/users
+Content-Type: application/json
+
+{
+  "id":"03",
+  "name":"ponnu",
+  "age":21
+}
+###
+DELETE http://localhost:1424/user-api/users/03
+
+//get and delete request donot pass data -> no body . so that these two requests can send data through end point
+//post request and put request should send data to the api as body of the request object.
+
+
+###
+GET http://localhost:1424/product-api/products
+
+###
+GET http://localhost:1424/product-api/products/apple
+###
+POST http://localhost:1424/product-api/products
+Content-Type: application/json
+
+{
+  "productId":"1",
+  "name":"laptop",
+  "brand":"acer",
+  "price":135000
+}
+
+###
+PUT http://localhost:1424/product-api/products
+Content-Type: application/json
+
+{
+  "productId":"1",
+  "name":"macbook",
+  "brand":"Apple",
+  "price":250000
+}
+
+###
+DELETE http://localhost:1424/product-api/products/3
